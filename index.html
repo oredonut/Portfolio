@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anu' portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🌹 <span>Anuoluwaa</span></div>
+        <ul>
+            <li><a href="index.html" onclick="showPage('about')">ABOUT</a></li>
+            <li><a href="projects.html" onclick="showPage('projects')">PROJECTS</a></li>
+            <li><a href="contacts.html" class="cta-btn" onclick="showPage('contact')">LET'S TALK</a></li>
+        </ul>
+    </nav>
+
+    <div id="about" class="page active">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h3>Hello, I'm</h3>
+                <h1>Anuoluwapo<br>Odebiyi</h1>
+                <p class="subtitle">Frontend Developer|Student|Tech Enthusiast</p>
+                <div class="tabs">
+                    <button class="tab">ABOUT</button>
+                    <button class="tab inactive">MY PROJECTS</button>
+                    <button  class="tab inactive" >EVENTS</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="portfolio.jpg" alt="Anuoluwapo Odebiyi">
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="about-grid">
+                <div class="illustration">
+                  <img src="imagee.jpg" alt="">  
+                </div>
+                <div class="about-content">
+                    <h4>ABOUT ME</h4>
+                    <h2>Why you should connect with me?</h2>
+                    <p>I am Odebiyi Anuoluwapo , A student of the University of Lagos studying Computer Science currently in 200 level.</p>
+                    <p>I bring a unique set of skills to the table, I am an open minded person, Always ready to learn new things and ready to take risks for the benefit of our collaboration.
+                        Although I haven't wored on a  lot of projects,but I can say the few I have worked on is a very good startin point in  my tech Journey, This portfolio is one of my proud works, And i'm hoping to do a lot more.
+                    </p>
+                    <button class="learn-more">LEARN MORE</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <div class="nav-arrows">
+                    <button class="arrow">←</button>
+                    <button class="arrow">→</button>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="screenshot.png" alt="project">
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="screenshot2.jpg" alt="project">
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project Screenshot</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="projects" class="page">
+        <section class="projects-section" style="padding-top: 5rem;">
+            <div class="section-header">
+                <h2>All Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">Project 1</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project 2</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project 3</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project 4</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project 5</div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">Project 6</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="contact" class="page">
+        <section class="contact-section">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
